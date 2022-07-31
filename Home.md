@@ -1,5 +1,5 @@
 
-### GET /api/image/:id
+# GET /api/image/:id
 
 이미지 정보를 가져옵니다.
 
@@ -27,6 +27,8 @@
   }
 }
 ```
+
+---
 
 ### POST /api/image
 
