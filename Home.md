@@ -1,5 +1,6 @@
+# API 문서
 
-# GET /api/image/:id
+## GET /api/image/:id
 
 이미지 정보를 가져옵니다.
 
@@ -30,7 +31,7 @@
 
 ---
 
-### POST /api/image
+## POST /api/image
 
 이미지를 업로드합니다.
 
@@ -61,7 +62,7 @@
 
 ---
 
-### DELETE /api/image/:filePath
+## DELETE /api/image/:filePath
 
 이미지를 삭제합니다.
 
@@ -83,7 +84,7 @@
 
 ---
 
-### GET /image/:filePath
+## GET /image/:filePath
 
 최적화된 이미지를 가져옵니다.
 
@@ -106,7 +107,7 @@ w 또는 h가 원본 이미지의 너비 또는 높이보다 크다면, 결과 �
 
 ---
 
-### GET /image/original/:filePath
+## GET /image/original/:filePath
 
 이미지 원본을 가져옵니다.
 
