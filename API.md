@@ -4,11 +4,12 @@
 
 이미지 정보를 가져옵니다.
 
-**Path Parameters**
+**Parameters**
 
-| Name | Type   | Description |
-| ---- | ------ | ----------- |
-| id   | string | 파일 ID     |
+| Parameter | Parameter Type | Data Type | Description |
+| --------- | -------------- | --------- | ----------- |
+| id        | Path           | string    | 파일 ID      |
+| width (optional)     | Query| string    | 너비      |
 
 **Response Example**
 
