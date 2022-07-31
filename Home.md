@@ -1,4 +1,4 @@
-# API 문서
+# 이미지
 
 ## GET /api/image/:id
 
@@ -12,7 +12,7 @@
 
 **Response Example**
 
-200: OK
+🟢 200: OK
 
 ```json
 {
@@ -28,6 +28,7 @@
   }
 }
 ```
+
 
 ---
 
@@ -83,6 +84,8 @@
 ```
 
 ---
+
+# 이미지 2
 
 ## GET /image/:filePath
 
